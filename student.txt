@@ -1,1 +1,4 @@
-strut Student
+struct Student{
+  char name[100];
+int age;
+};
